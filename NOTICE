@@ -1,0 +1,18 @@
+legal-draft-romania
+
+Pluginul `legal-ro` este o lucrare derivată din pluginul „Legal” (v1.3.0) din
+https://github.com/anthropics/knowledge-work-plugins, © Anthropic, PBC,
+licențiat Apache License 2.0.
+
+Modificări față de original: toate cele 9 skill-uri au fost rescrise în limba
+română și adaptate la dreptul românesc; a fost adăugat skill-ul `legislatie-ro`;
+au fost adăugate dosarele `references/` cu extrase de lege, conectorul
+„Global law” în `.mcp.json` și documentația în română.
+
+Textele de lege din dosarele `references/` provin din corpusul
+https://github.com/lexifina/romania-law (commit 25d609d, 10 decembrie 2026),
+care le preia de pe Portalul legislativ al Ministerului Justiției,
+https://legislatie.just.ro. Textele oficiale de natură legislativă nu sunt
+protejate de dreptul de autor (art. 9 lit. b) din Legea nr. 8/1996);
+contribuțiile proprii ale Lexifina sunt dedicate domeniului public (CC0 1.0).
+Nici Ministerul Justiției, nici Lexifina, nici Anthropic nu girează acest proiect.

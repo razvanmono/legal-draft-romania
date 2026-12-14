@@ -1,0 +1,18 @@
+{
+  "name": "legal-draft-romania",
+  "owner": {
+    "name": "Contribuitorii legal-draft-romania"
+  },
+  "metadata": {
+    "description": "Pluginuri Claude pentru munca juridică pe drept românesc, cu trimiteri verificate la textul de lege."
+  },
+  "plugins": [
+    {
+      "name": "legal-ro",
+      "source": "./legal-ro",
+      "description": "Asistent pentru echipa juridică internă, pe drept românesc: revizuire de contracte, triere de NDA-uri, conformitate, răspunsuri-tip, evaluare de risc, cu extrase de lege verificate și conector la legislația la zi.",
+      "category": "legal",
+      "license": "Apache-2.0"
+    }
+  ]
+}

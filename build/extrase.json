@@ -1,0 +1,612 @@
+{
+  "corpus": {
+    "repo": "https://github.com/lexifina/romania-law",
+    "commit": "25d609d448e8cfdbe9000968c47739dfd03f0f26",
+    "commit_date": "2026-12-10"
+  },
+  "themes": {
+    "contracte-cod-civil": {
+      "title": "Contracte: Codul civil (formare, efecte, răspundere, clauză penală, rezoluțiune, cesiune, prescripție)",
+      "items": [
+        {
+          "act": "lege/2009/287",
+          "arts": [
+            "1169",
+            "1170",
+            "1178",
+            "1182",
+            "1183",
+            "1184",
+            "1202",
+            "1203",
+            "1255",
+            "1266",
+            "1269",
+            "1270",
+            "1271",
+            "1272",
+            "1276",
+            "1277",
+            "1315",
+            "1316",
+            "1317",
+            "1350",
+            "1351",
+            "1355",
+            "1516",
+            "1521",
+            "1522",
+            "1523",
+            "1530",
+            "1531",
+            "1533",
+            "1534",
+            "1535",
+            "1536",
+            "1538",
+            "1539",
+            "1540",
+            "1541",
+            "1549",
+            "1550",
+            "1551",
+            "1552",
+            "1553",
+            "1554",
+            "1556",
+            "1557",
+            "1566",
+            "1570",
+            "1573",
+            "1707",
+            "1708",
+            "2515",
+            "2517",
+            "2523",
+            "2537",
+            "2540",
+            "2545",
+            "2548",
+            "2640"
+          ]
+        }
+      ]
+    },
+    "plati-dobanzi": {
+      "title": "Plăți între profesioniști, dobânzi și penalități (OG 13/2011, Legea 72/2013)",
+      "items": [
+        {
+          "act": "og/2011/13",
+          "arts": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "8",
+            "10"
+          ]
+        },
+        {
+          "act": "lege/2013/72",
+          "arts": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "10",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    "consumatori": {
+      "title": "Consumatori: clauze abuzive, contracte la distanță, conformitate, practici comerciale, comerț electronic",
+      "items": [
+        {
+          "act": "lege/2000/193",
+          "arts": [
+            "1",
+            "2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "12",
+            "13",
+            "14",
+            "16"
+          ]
+        },
+        {
+          "act": "oug/2014/34",
+          "arts": [
+            "9",
+            "10",
+            "11",
+            "13",
+            "16"
+          ]
+        },
+        {
+          "act": "oug/2021/140",
+          "arts": [
+            "9",
+            "10",
+            "11",
+            "15"
+          ]
+        },
+        {
+          "act": "lege/2007/363",
+          "arts": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "15"
+          ]
+        },
+        {
+          "act": "lege/2002/365",
+          "arts": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ]
+        },
+        {
+          "act": "og/2000/99",
+          "arts": [
+            "41",
+            "42",
+            "45"
+          ]
+        }
+      ]
+    },
+    "date-personale": {
+      "title": "Date personale și incidente: GDPR, Legea 190/2018, Legea 506/2004, ANSPDCP, NIS2",
+      "items": [
+        {
+          "act": "ue/regulament/2016/679",
+          "arts": [
+            "5",
+            "6",
+            "7",
+            "9",
+            "12",
+            "15",
+            "17",
+            "21",
+            "28",
+            "30",
+            "32",
+            "33",
+            "34",
+            "35",
+            "37",
+            "44",
+            "46",
+            "83"
+          ]
+        },
+        {
+          "act": "lege/2018/190",
+          "arts": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "8",
+            "10",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "act": "lege/2004/506",
+          "arts": [
+            "4",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "act": "lege/2005/102",
+          "arts": [
+            "14",
+            "18",
+            "20",
+            "23"
+          ]
+        },
+        {
+          "act": "oug/2024/155",
+          "arts": [
+            "15"
+          ]
+        }
+      ]
+    },
+    "confidentialitate-concurenta-pi": {
+      "title": "Confidențialitate, secrete comerciale, neconcurență, concurență, proprietate intelectuală, avertizori",
+      "items": [
+        {
+          "act": "lege/2009/287",
+          "arts": [
+            "1184",
+            "1538",
+            "1541"
+          ]
+        },
+        {
+          "act": "lege/1991/11",
+          "arts": [
+            "1-1",
+            "2"
+          ]
+        },
+        {
+          "act": "oug/2019/25",
+          "arts": [
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "act": "lege/2003/53",
+          "arts": [
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "26",
+            "38"
+          ]
+        },
+        {
+          "act": "lege/1996/21",
+          "arts": [
+            "5",
+            "53",
+            "55"
+          ]
+        },
+        {
+          "act": "lege/1996/8",
+          "arts": [
+            "40",
+            "42",
+            "45",
+            "75"
+          ]
+        },
+        {
+          "act": "lege/2022/361",
+          "arts": [
+            "8",
+            "9",
+            "22",
+            "27"
+          ]
+        }
+      ]
+    },
+    "semnare-reprezentare": {
+      "title": "Semnare și reprezentare: forma contractului, puterea de reprezentare, semnătura electronică, proba înscrisurilor",
+      "items": [
+        {
+          "act": "lege/2009/287",
+          "arts": [
+            "209",
+            "218",
+            "219",
+            "1174",
+            "1178",
+            "1203",
+            "1242",
+            "1243",
+            "1244",
+            "1295",
+            "1309",
+            "2013",
+            "2016"
+          ]
+        },
+        {
+          "act": "lege/1990/31",
+          "arts": [
+            "55",
+            "70",
+            "70-1",
+            "71",
+            "75",
+            "143-1",
+            "143-2",
+            "153-3",
+            "197"
+          ]
+        },
+        {
+          "act": "lege/2024/214",
+          "arts": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "act": "ue/regulament/2014/910",
+          "arts": [
+            "25",
+            "26"
+          ]
+        },
+        {
+          "act": "lege/2010/134",
+          "arts": [
+            "266",
+            "267",
+            "268",
+            "274",
+            "275",
+            "278",
+            "282",
+            "283",
+            "284"
+          ]
+        },
+        {
+          "act": "og/2015/17",
+          "arts": [
+            "5"
+          ]
+        }
+      ]
+    },
+    "litigii-procedura": {
+      "title": "Litigii, solicitări de la instanțe și autorități, sancțiuni, secret profesional",
+      "items": [
+        {
+          "act": "lege/2010/134",
+          "arts": [
+            "126",
+            "187",
+            "293",
+            "294",
+            "297",
+            "298",
+            "548",
+            "549",
+            "550",
+            "784",
+            "787",
+            "790",
+            "1014",
+            "1015",
+            "1016",
+            "1024",
+            "1026",
+            "1067",
+            "1068"
+          ]
+        },
+        {
+          "act": "og/2001/2",
+          "arts": [
+            "13",
+            "14",
+            "28",
+            "31"
+          ]
+        },
+        {
+          "act": "lege/2009/286",
+          "arts": [
+            "135",
+            "136",
+            "137"
+          ]
+        },
+        {
+          "act": "lege/2010/135",
+          "arts": [
+            "154",
+            "170"
+          ]
+        },
+        {
+          "act": "lege/2015/207",
+          "arts": [
+            "58",
+            "64"
+          ]
+        },
+        {
+          "act": "lege/1996/21",
+          "arts": [
+            "38",
+            "39",
+            "53",
+            "55"
+          ]
+        },
+        {
+          "act": "lege/1995/51",
+          "arts": [
+            "11",
+            "34"
+          ]
+        },
+        {
+          "act": "lege/2003/514",
+          "arts": [
+            "1",
+            "3",
+            "4",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "act": "lege/2014/85",
+          "arts": [
+            "169"
+          ]
+        },
+        {
+          "act": "lege/1990/31",
+          "arts": [
+            "72",
+            "73",
+            "144-1",
+            "144-2",
+            "155"
+          ]
+        },
+        {
+          "act": "lege/2006/192",
+          "arts": [
+            "2",
+            "43"
+          ]
+        }
+      ]
+    },
+    "societati-guvernanta": {
+      "title": "Societăți: adunări generale, consiliu de administrație, hotărâri și contestarea lor (Legea 31/1990)",
+      "items": [
+        {
+          "act": "lege/1990/31",
+          "arts": [
+            "110",
+            "111",
+            "113",
+            "117",
+            "119",
+            "129",
+            "131",
+            "132",
+            "133",
+            "141",
+            "143-2",
+            "191",
+            "192",
+            "193",
+            "194",
+            "195",
+            "196",
+            "197"
+          ]
+        }
+      ]
+    },
+    "competenta-arbitraj": {
+      "title": "Legea aplicabilă, alegerea instanței și arbitrajul",
+      "items": [
+        {
+          "act": "lege/2009/287",
+          "arts": [
+            "1203",
+            "2640"
+          ]
+        },
+        {
+          "act": "lege/2010/134",
+          "arts": [
+            "126",
+            "548",
+            "549",
+            "550",
+            "1067",
+            "1068"
+          ]
+        }
+      ]
+    }
+  },
+  "skills": {
+    "legislatie-ro": [
+      "contracte-cod-civil",
+      "plati-dobanzi",
+      "consumatori",
+      "date-personale",
+      "confidentialitate-concurenta-pi",
+      "semnare-reprezentare",
+      "litigii-procedura",
+      "societati-guvernanta",
+      "competenta-arbitraj"
+    ],
+    "review-contract": [
+      "contracte-cod-civil",
+      "plati-dobanzi",
+      "confidentialitate-concurenta-pi",
+      "consumatori",
+      "date-personale",
+      "competenta-arbitraj"
+    ],
+    "triage-nda": [
+      "confidentialitate-concurenta-pi",
+      "contracte-cod-civil",
+      "competenta-arbitraj"
+    ],
+    "compliance-check": [
+      "date-personale",
+      "consumatori",
+      "confidentialitate-concurenta-pi"
+    ],
+    "legal-response": [
+      "date-personale",
+      "litigii-procedura"
+    ],
+    "legal-risk-assessment": [
+      "litigii-procedura",
+      "contracte-cod-civil",
+      "date-personale"
+    ],
+    "meeting-briefing": [
+      "societati-guvernanta"
+    ],
+    "brief": [
+      "date-personale",
+      "litigii-procedura"
+    ],
+    "signature-request": [
+      "semnare-reprezentare"
+    ],
+    "vendor-check": [
+      "date-personale",
+      "plati-dobanzi"
+    ]
+  },
+  "index_only_acts": [
+    "lege/2015/207",
+    "lege/2019/129",
+    "lege/1998/84",
+    "og/1992/21",
+    "lege/2008/158",
+    "lege/2024/50",
+    "oug/2021/141",
+    "oug/2021/120",
+    "lege/2018/81",
+    "lege/2001/455",
+    "ue/regulament/2008/593",
+    "ue/regulament/2012/1215",
+    "ue/regulament/2024/1689",
+    "ue/regulament/2022/2065"
+  ]
+}
