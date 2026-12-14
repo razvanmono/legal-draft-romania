@@ -1,6 +1,6 @@
 {
   "name": "legal-ro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Asistent pentru echipa juridică internă, pe drept românesc: analiză de contracte, triaj de NDA-uri, verificări de conformitate (GDPR, consumatori, concurență), răspunsuri-tip și briefinguri, cu trimiteri la articole de lege verificate în corpusul lexifina/romania-law.",
   "author": {
     "name": "Contribuitorii legal-draft-romania"
